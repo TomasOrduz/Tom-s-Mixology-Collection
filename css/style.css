@@ -1,3 +1,8 @@
+
+/* ========================================
+   GENERAL STYLES
+======================================== */
+
 body {
     background-color: #101010;
     color: #F5F0E8;
@@ -8,6 +13,11 @@ body {
 h1, h2 {
     font-family: Georgia, serif;
 }
+
+
+/* ========================================
+   HEADER AND NAVIGATION
+======================================== */
 
 header {
     background-color: #101010;
@@ -35,6 +45,7 @@ nav ul {
     margin: 0;
     padding: 0;
 }
+
 nav a {
     color: #F5F0E8;
     text-decoration: none;
@@ -46,33 +57,10 @@ nav a:hover {
     color: #D4B483;
 }
 
-@media (max-width: 768px) {
 
-    header {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-}
-footer {
-    background-color: #101010;
-    color: #D4B483;
-    text-align: center;
-    padding: 20px;
-    border-top: 1px solid #4A1520;
-}
-
-footer p {
-    font-size: 14px;
-    margin: 0;
-}
-
-
+/* ========================================
+   HERO SECTION
+======================================== */
 
 .hero {
     text-align: left;
@@ -92,8 +80,6 @@ footer p {
     background-position: center, right center;
     background-repeat: no-repeat;
 }
-
-
 
 .hero-welcome {
     color: #D4B483;
@@ -125,7 +111,6 @@ footer p {
     margin: 0 0 40px 0;
 }
 
-
 .hero-button {
     display: inline-block;
     background-color: #722F37;
@@ -142,29 +127,10 @@ footer p {
     background-color: #4A1520;
 }
 
-@media (max-width: 768px) {
 
-    .hero {
-        padding: 80px 20px;
-    }
-
-    .hero-title {
-        font-size: 38px;
-    }
-
-    .hero-description {
-        font-size: 16px;
-    }
-
-    .hero-welcome {
-        font-size: 12px;
-        letter-spacing: 2px;
-    }
-
-}
-
-
-/* Categories Section */
+/* ========================================
+   CATEGORIES SECTION
+======================================== */
 
 .categories {
     padding: 60px 8%;
@@ -178,6 +144,7 @@ footer p {
     margin: 0 0 30px 0;
 }
 
+
 /* Categories Grid */
 
 .categories-grid {
@@ -186,20 +153,24 @@ footer p {
     gap: 25px;
 }
 
+
 /* Category Cards */
 
 .category-card {
     background-color: #151515;
     border: 1px solid #303030;
     overflow: hidden;
-    transition: transform 0.3s ease,
-                border-color 0.3s ease;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease;
 }
 
 .category-card:hover {
     transform: translateY(-5px);
     border-color: #D4B483;
 }
+
 
 /* Category Images */
 
@@ -209,6 +180,7 @@ footer p {
     object-fit: cover;
     display: block;
 }
+
 
 /* Category Content */
 
@@ -242,44 +214,19 @@ footer p {
     color: #F5F0E8;
 }
 
-/* Categories Responsive Design */
 
-@media (max-width: 1024px) {
-
-    .categories-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-}
-
-@media (max-width: 768px) {
-
-    .categories {
-        padding: 40px 5%;
-    }
-
-    .categories-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .section-title {
-        font-size: 28px;
-    }
-
-}
-
-        font-size: 28px;
-    }
-
-}
-
-/* About the Project Section */
+/* ========================================
+   ABOUT THE PROJECT SECTION
+======================================== */
 
 .about-project {
     display: grid;
     grid-template-columns: 1fr 2fr;
     background-color: #350D15;
 }
+
+
+/* About Image */
 
 .about-image img {
     width: 100%;
@@ -288,6 +235,9 @@ footer p {
     object-fit: cover;
     display: block;
 }
+
+
+/* About Content */
 
 .about-content {
     padding: 60px 8%;
@@ -312,6 +262,7 @@ footer p {
 }
 
 .about-title {
+    color: #F5F0E8;
     font-size: 42px;
     font-weight: 400;
     line-height: 1.2;
@@ -332,9 +283,94 @@ footer p {
     margin: 0 0 30px 0;
 }
 
-/* About Section Responsive Design */
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    background-color: #101010;
+    color: #D4B483;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #4A1520;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN - TABLETS
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE
+======================================== */
 
 @media (max-width: 768px) {
+
+    /* Header and Navigation */
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+
+    /* Hero Section */
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero-title {
+        font-size: 38px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-welcome {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+
+    /* Categories Section */
+
+    .categories {
+        padding: 40px 5%;
+    }
+
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+
+    /* About the Project Section */
 
     .about-project {
         grid-template-columns: 1fr;
@@ -354,3 +390,4 @@ footer p {
     }
 
 }
+
