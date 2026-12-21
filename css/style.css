@@ -272,3 +272,85 @@ footer p {
     }
 
 }
+
+/* About the Project Section */
+
+.about-project {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    background-color: #350D15;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    object-fit: cover;
+    display: block;
+}
+
+.about-content {
+    padding: 60px 8%;
+
+    background: linear-gradient(
+        135deg,
+        #4A1520,
+        #25090E
+    );
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.about-label {
+    color: #D4B483;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin: 0 0 20px 0;
+}
+
+.about-title {
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0 0 25px 0;
+}
+
+.about-title span {
+    display: block;
+    color: #D85B68;
+    font-style: italic;
+}
+
+.about-description {
+    color: #D8C9C5;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 0 0 30px 0;
+}
+
+/* About Section Responsive Design */
+
+@media (max-width: 768px) {
+
+    .about-project {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 280px;
+        min-height: 0;
+    }
+
+    .about-content {
+        padding: 40px 6%;
+    }
+
+    .about-title {
+        font-size: 32px;
+    }
+
+}
