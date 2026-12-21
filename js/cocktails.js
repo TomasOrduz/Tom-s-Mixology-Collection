@@ -1,37 +1,3 @@
-
-// ========================================
-// COCKTAIL COLLECTION DATA
-// ========================================
-
-const cocktails = [
-
-    {
-        name: "Negroni",
-        category: "The Unforgettables",
-        image: "images/iba/negroni.jpg",
-        ingredients: ["Gin", "Campari", "Sweet Vermouth"],
-        recipe: "https://iba-world.com/iba-cocktail/negroni/"
-    },
-
-    {
-        name: "Margarita",
-        category: "Contemporary Classics",
-        image: "images/iba/margarita.jpg",
-        ingredients: ["Tequila", "Triple Sec", "Lime"],
-        recipe: "https://iba-world.com/iba-cocktail/margarita/"
-    },
-
-    {
-        name: "Penicillin",
-        category: "New Era Drinks",
-        image: "images/iba/penicillin.jpg",
-        ingredients: ["Scotch", "Lemon", "Honey", "Ginger"],
-        recipe: "https://iba-world.com/iba-cocktail/penicillin/"
-    }
-
-];
-
-
 // ========================================
 // SELECT HTML ELEMENTS
 // ========================================
@@ -40,7 +6,9 @@ const cocktailGrid = document.getElementById("cocktail-grid");
 
 const searchInput = document.getElementById("cocktail-search");
 
-const filterButtons = document.querySelectorAll(".filter-button[data-category]");
+const filterButtons = document.querySelectorAll(
+    ".filter-button[data-category]"
+);
 
 const resultsCount = document.getElementById("results-count");
 
@@ -57,7 +25,7 @@ let activeCategory = "All Cocktails";
 
 
 // ========================================
-// DISPLAY COCKTAILS FUNCTION
+// DISPLAY COCKTAILS
 // ========================================
 
 function displayCocktails(cocktailList) {
@@ -83,14 +51,16 @@ function displayCocktails(cocktailList) {
                     </p>
 
                     <p class="cocktail-ingredients">
-                        ${cocktail.ingredients.join(" · ")}
+                        ${cocktail.ingredients
+                            .map(ingredient => ingredient.name)
+                            .join(" · ")}
                     </p>
 
-                    <a href="${cocktail.recipe}"
-                       target="_blank"
-                       rel="noopener noreferrer"
+                    <a href="recipe.html?cocktail=${encodeURIComponent(cocktail.id)}"
                        class="cocktail-link">
+
                         View Recipe →
+
                     </a>
 
                 </div>
@@ -102,7 +72,7 @@ function displayCocktails(cocktailList) {
     });
 
 
-    // Update the results counter
+    // Update Results Counter
 
     const total = cocktailList.length;
 
@@ -110,7 +80,7 @@ function displayCocktails(cocktailList) {
         `${total} ${total === 1 ? "cocktail" : "cocktails"} found`;
 
 
-    // Show or hide the no results message
+    // Show or Hide No Results Message
 
     noResults.hidden = total !== 0;
 
@@ -118,14 +88,14 @@ function displayCocktails(cocktailList) {
 
 
 // ========================================
-// FILTER COCKTAILS FUNCTION
+// FILTER COCKTAILS
 // ========================================
 
 function filterCocktails() {
 
     const searchTerm = searchInput.value.trim().toLowerCase();
 
-    const filteredCocktails = cocktails.filter(cocktail => {
+    const filteredCocktails = cocktailData.filter(cocktail => {
 
         const matchesCategory =
             activeCategory === "All Cocktails" ||
@@ -136,7 +106,7 @@ function filterCocktails() {
 
         const matchesIngredients =
             cocktail.ingredients.some(ingredient =>
-                ingredient.toLowerCase().includes(searchTerm)
+                ingredient.name.toLowerCase().includes(searchTerm)
             );
 
         return matchesCategory &&
@@ -215,7 +185,7 @@ clearFiltersButton.addEventListener("click", () => {
 
 
 // ========================================
-// INITIALIZE THE COLLECTION
+// INITIALIZE COLLECTION
 // ========================================
 
 filterCocktails();
