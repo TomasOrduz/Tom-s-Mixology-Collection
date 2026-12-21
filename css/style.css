@@ -884,3 +884,207 @@ footer {
     }
 
 }
+/* ========================================
+   INDIVIDUAL COCKTAIL RECIPE PAGE
+======================================== */
+
+.recipe-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 5% 80px;
+}
+
+
+/* Back to Collection */
+
+.back-link {
+    display: inline-block;
+    color: var(--color-gold);
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 30px;
+
+    transition: color 0.3s ease;
+}
+
+.back-link:hover {
+    color: var(--color-text);
+}
+
+
+/* Main Recipe Card */
+
+.recipe-card {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: 15px;
+    padding: 25px;
+}
+
+
+/* Two Column Layout */
+
+.recipe-main {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 35px;
+}
+
+
+/* Cocktail Image */
+
+.recipe-image img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+
+/* Cocktail Information */
+
+.recipe-category {
+    color: var(--color-gold);
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin: 0 0 15px;
+}
+
+.recipe-title {
+    color: var(--color-text);
+    font-size: 52px;
+    font-weight: 400;
+    margin: 0 0 15px;
+}
+
+.recipe-description {
+    color: var(--color-muted);
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0 0 25px;
+}
+
+
+/* Ingredients */
+
+.recipe-ingredients {
+    border-top: 1px solid var(--color-burgundy);
+    padding-top: 20px;
+}
+
+.recipe-information h2 {
+    color: var(--color-text);
+    font-size: 24px;
+    font-weight: 400;
+    margin: 0 0 20px;
+}
+
+.ingredient-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.ingredient-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 10px 0;
+    font-size: 16px;
+}
+
+.ingredient-list li span:last-child {
+    color: var(--color-gold);
+    white-space: nowrap;
+}
+
+
+/* Preparation */
+
+.recipe-preparation {
+    border-top: 1px solid var(--color-border);
+    margin-top: 25px;
+    padding-top: 25px;
+}
+
+.recipe-preparation p {
+    color: var(--color-muted);
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* Cocktail Specifications */
+
+.recipe-specifications {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    border-top: 1px solid var(--color-burgundy);
+
+    margin-top: 30px;
+    padding-top: 30px;
+}
+
+.recipe-specification {
+    text-align: center;
+    padding: 10px;
+}
+
+.recipe-specification h3 {
+    color: var(--color-gold);
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0 0 12px;
+}
+
+.recipe-specification p {
+    color: var(--color-text);
+    font-size: 15px;
+    margin: 0;
+}
+
+
+/* ========================================
+   RECIPE PAGE - RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+
+    .recipe-page {
+        padding: 30px 5% 50px;
+    }
+
+    .recipe-card {
+        padding: 20px;
+    }
+
+    .recipe-main {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .recipe-title {
+        font-size: 40px;
+    }
+
+    .recipe-specification h3 {
+        font-size: 15px;
+    }
+
+    .recipe-specification p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .recipe-specifications {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+}
