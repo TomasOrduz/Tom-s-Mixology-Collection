@@ -301,23 +301,76 @@ nav a:hover {
 }
 
 
+
 /* ========================================
    FOOTER
 ======================================== */
 
 footer {
-    background-color: #101010;
-    color: #D4B483;
-    text-align: center;
-    padding: 20px;
-    border-top: 1px solid #4A1520;
+    background-color: var(--color-background);
+    border-top: 1px solid var(--color-burgundy);
+    padding: 50px 8% 20px;
 }
 
-footer p {
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    margin-bottom: 35px;
+}
+
+.footer-brand h2 {
+    color: var(--color-gold);
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0 0 15px 0;
+}
+
+.footer-brand p {
+    color: var(--color-muted);
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 350px;
+}
+
+.footer-links h3 {
+    color: var(--color-text);
+    font-size: 17px;
+    margin: 0 0 15px 0;
+}
+
+.footer-links ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: var(--color-muted);
+    text-decoration: none;
     font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--color-gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--color-burgundy);
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #999999;
+    font-size: 13px;
     margin: 0;
 }
-
 
 /* ========================================
    RESPONSIVE DESIGN - TABLETS
