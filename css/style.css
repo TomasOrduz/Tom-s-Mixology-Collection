@@ -1328,3 +1328,7 @@ footer {
     }
 
 }
+.recipe-card[hidden],
+.recipe-details[hidden] {
+    display: none;
+}
