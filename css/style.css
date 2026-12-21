@@ -1561,3 +1561,197 @@ footer {
     }
 
 }
+
+/* ========================================
+   ABOUT PAGE
+======================================== */
+
+.about-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 5% 80px;
+}
+
+
+/* Creator Profile */
+
+.creator-card {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.creator-image {
+    position: relative;
+    min-height: 450px;
+}
+
+.creator-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.creator-content {
+    padding: 40px;
+}
+
+.creator-content h2 {
+    color: var(--color-text);
+    font-size: 44px;
+    font-weight: 400;
+    margin: 0 0 10px;
+}
+
+.creator-role {
+    color: var(--color-gold);
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-style: italic;
+    margin: 0 0 25px;
+}
+
+.creator-content p:not(.about-label):not(.creator-role) {
+    color: var(--color-muted);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.creator-content .hero-button {
+    margin-top: 15px;
+}
+
+
+/* Philosophy and Professional Background */
+
+.philosophy-section,
+.background-section {
+    margin-top: 60px;
+}
+
+.philosophy-grid,
+.background-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.philosophy-card {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 30px;
+    transition: border-color 0.3s ease;
+}
+
+.philosophy-card:hover {
+    border-color: var(--color-gold);
+}
+
+.philosophy-card h3 {
+    color: var(--color-gold);
+    font-size: 25px;
+    font-weight: 400;
+    margin: 0 0 20px;
+}
+
+.philosophy-card p {
+    color: var(--color-muted);
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* Project Vision */
+
+.project-vision {
+    background: linear-gradient(
+        135deg,
+        var(--color-burgundy),
+        #21090E
+    );
+
+    border: 1px solid var(--color-burgundy);
+    border-radius: 12px;
+    text-align: center;
+    padding: 60px 8%;
+    margin-top: 60px;
+}
+
+.project-vision h2 {
+    color: var(--color-text);
+    font-size: 38px;
+    font-weight: 400;
+    margin: 0 0 25px;
+}
+
+.project-vision p:not(.about-label) {
+    color: #D8C9C5;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto 20px;
+}
+
+.project-vision .hero-button {
+    margin-top: 15px;
+}
+
+
+/* References and Development */
+
+.project-information {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+
+/* Responsive About Page */
+
+@media (max-width: 768px) {
+
+    .about-page {
+        padding: 20px 5% 50px;
+    }
+
+    .creator-card,
+    .philosophy-grid,
+    .background-grid,
+    .project-information {
+        grid-template-columns: 1fr;
+    }
+
+    .creator-image {
+        min-height: 300px;
+    }
+
+    .creator-content {
+        padding: 25px;
+    }
+
+    .creator-content h2 {
+        font-size: 34px;
+    }
+
+    .philosophy-card {
+        padding: 25px;
+    }
+
+    .project-vision {
+        padding: 40px 6%;
+    }
+
+    .project-vision h2 {
+        font-size: 30px;
+    }
+
+}
