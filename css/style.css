@@ -546,3 +546,117 @@ nav a.active {
     }
 
 }
+
+/* ========================================
+   COCKTAIL COLLECTION GRID
+======================================== */
+
+.cocktail-collection {
+    padding: 20px 8% 80px;
+}
+
+.cocktail-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* Cocktail Cards */
+
+.cocktail-card {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.cocktail-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-gold);
+}
+
+
+/* Cocktail Images */
+
+.cocktail-card img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Cocktail Information */
+
+.cocktail-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.cocktail-content h2 {
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0 0 10px;
+}
+
+.cocktail-category {
+    color: var(--color-gold);
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin: 0 0 15px;
+}
+
+.cocktail-ingredients {
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 25px;
+}
+
+.cocktail-link {
+    color: var(--color-gold);
+    text-decoration: none;
+    font-size: 14px;
+
+    margin-top: auto;
+    padding-top: 15px;
+
+    border-top: 1px solid var(--color-border);
+    transition: color 0.3s ease;
+}
+
+.cocktail-link:hover {
+    color: var(--color-text);
+}
+
+
+/* Cocktail Collection Responsive Design */
+
+@media (max-width: 1024px) {
+
+    .cocktail-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .cocktail-collection {
+        padding: 20px 5% 40px;
+    }
+
+    .cocktail-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
