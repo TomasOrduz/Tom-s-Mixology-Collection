@@ -1,4 +1,7 @@
-/* Global CSS Variables */
+
+/* ========================================
+   GLOBAL CSS VARIABLES
+======================================== */
 
 :root {
     --color-background: #101010;
@@ -14,18 +17,30 @@
     --font-heading: Georgia, serif;
     --font-body: Arial, sans-serif;
 }
+
+
+/* ========================================
+   GENERAL STYLES
+======================================== */
+
 * {
     box-sizing: border-box;
 }
+
 body {
-    background-color: #101010;
-    color: #F5F0E8;
-    font-family: Arial, sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
     margin: 0;
 }
 
-h1, h2 {
-    font-family: Georgia, serif;
+h1, h2, h3 {
+    font-family: var(--font-heading);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 4px;
 }
 
 
@@ -34,12 +49,12 @@ h1, h2 {
 ======================================== */
 
 header {
-    background-color: #101010;
+    background-color: var(--color-background);
     padding: 20px 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid #4A1520;
+    border-bottom: 1px solid var(--color-burgundy);
 }
 
 header h2 {
@@ -48,7 +63,7 @@ header h2 {
 }
 
 header h2 a {
-    color: #D4B483;
+    color: var(--color-gold);
     text-decoration: none;
 }
 
@@ -61,26 +76,27 @@ nav ul {
 }
 
 nav a {
-    color: #F5F0E8;
+    color: var(--color-text);
     text-decoration: none;
     font-size: 15px;
     transition: color 0.3s ease;
 }
 
-nav a:hover {
-    color: #D4B483;
+nav a:hover,
+nav a.active {
+    color: var(--color-gold);
 }
 
 
 /* ========================================
-   HERO SECTION
+   HOME - HERO SECTION
 ======================================== */
 
 .hero {
     text-align: left;
     padding: 100px 8%;
     min-height: 350px;
-    background-color: #101010;
+    background-color: var(--color-background);
 
     background-image:
         linear-gradient(
@@ -98,39 +114,39 @@ nav a:hover {
 }
 
 .hero-welcome {
-    color: #D4B483;
+    color: var(--color-gold);
     font-size: 14px;
     letter-spacing: 4px;
     margin-bottom: 20px;
 }
 
 .hero-title {
-    color: #F5F0E8;
+    color: var(--color-text);
     font-size: 60px;
     font-weight: 400;
     line-height: 1.1;
-    margin: 0 0 25px 0;
+    margin: 0 0 25px;
 }
 
 .hero-title span {
     display: block;
-    color: #B02A3C;
+    color: var(--color-accent);
     font-style: italic;
     font-size: 1.3em;
 }
 
 .hero-description {
-    color: #C8C8C8;
+    color: var(--color-muted);
     font-size: 18px;
     line-height: 1.8;
     max-width: 500px;
-    margin: 0 0 40px 0;
+    margin: 0 0 40px;
 }
 
 .hero-button {
     display: inline-block;
-    background-color: #722F37;
-    color: #F5F0E8;
+    background-color: var(--color-wine);
+    color: var(--color-text);
     padding: 15px 35px;
     text-decoration: none;
     font-size: 14px;
@@ -140,32 +156,29 @@ nav a:hover {
 }
 
 .hero-button:hover {
-    background-color: #4A1520;
+    background-color: var(--color-burgundy);
 }
 
 
 /* ========================================
-   CATEGORIES SECTION
+   HOME - CATEGORIES SECTION
 ======================================== */
 
 .categories {
     padding: 60px 8%;
-    background-color: #101010;
+    background-color: var(--color-background);
 }
 
 .section-title {
     font-size: 32px;
     font-weight: 400;
-    color: #F5F0E8;
-    margin: 0 0 30px 0;
+    color: var(--color-text);
+    margin: 0 0 30px;
 }
-
-
-/* Categories Grid */
 
 .categories-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
 }
 
@@ -173,9 +186,12 @@ nav a:hover {
 /* Category Cards */
 
 .category-card {
-    background-color: #151515;
-    border: 1px solid #303030;
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
     overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
 
     transition:
         transform 0.3s ease,
@@ -184,11 +200,8 @@ nav a:hover {
 
 .category-card:hover {
     transform: translateY(-5px);
-    border-color: #D4B483;
+    border-color: var(--color-gold);
 }
-
-
-/* Category Images */
 
 .category-card img {
     width: 100%;
@@ -202,65 +215,69 @@ nav a:hover {
 
 .category-content {
     padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
 .category-content h3 {
-    font-family: Georgia, serif;
     font-size: 23px;
     font-weight: 400;
-    color: #F5F0E8;
-    margin: 0 0 12px 0;
+    color: var(--color-text);
+    margin: 0 0 12px;
 }
 
 .category-content p {
     font-size: 15px;
-    color: #C8C8C8;
+    color: var(--color-muted);
     line-height: 1.6;
-    margin: 0 0 20px 0;
+    margin: 0 0 20px;
 }
 
 .category-content a {
-    color: #D4B483;
+    color: var(--color-gold);
     text-decoration: none;
     font-size: 14px;
+    margin-top: auto;
     transition: color 0.3s ease;
 }
 
 .category-content a:hover {
-    color: #F5F0E8;
+    color: var(--color-text);
 }
 
 
 /* ========================================
-   ABOUT THE PROJECT SECTION
+   HOME - ABOUT THE PROJECT
 ======================================== */
 
 .about-project {
     display: grid;
-    grid-template-columns: 1fr 2fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
     background-color: #350D15;
 }
 
-
-/* About Image */
+.about-image {
+    position: relative;
+    min-height: 380px;
+}
 
 .about-image img {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
-    min-height: 380px;
     object-fit: cover;
     display: block;
 }
-
-
-/* About Content */
 
 .about-content {
     padding: 60px 8%;
 
     background: linear-gradient(
         135deg,
-        #4A1520,
+        var(--color-burgundy),
         #25090E
     );
 
@@ -271,18 +288,18 @@ nav a:hover {
 }
 
 .about-label {
-    color: #D4B483;
+    color: var(--color-gold);
     font-size: 12px;
     letter-spacing: 3px;
-    margin: 0 0 20px 0;
+    margin: 0 0 20px;
 }
 
 .about-title {
-    color: #F5F0E8;
+    color: var(--color-text);
     font-size: 42px;
     font-weight: 400;
     line-height: 1.2;
-    margin: 0 0 25px 0;
+    margin: 0 0 25px;
 }
 
 .about-title span {
@@ -296,193 +313,13 @@ nav a:hover {
     font-size: 16px;
     line-height: 1.8;
     max-width: 600px;
-    margin: 0 0 30px 0;
-}
-
-
-
-/* ========================================
-   FOOTER
-======================================== */
-
-footer {
-    background-color: var(--color-background);
-    border-top: 1px solid var(--color-burgundy);
-    padding: 50px 8% 20px;
-}
-
-.footer-content {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 40px;
-    margin-bottom: 35px;
-}
-
-.footer-brand h2 {
-    color: var(--color-gold);
-    font-size: 28px;
-    font-weight: 400;
-    margin: 0 0 15px 0;
-}
-
-.footer-brand p {
-    color: var(--color-muted);
-    font-size: 15px;
-    line-height: 1.7;
-    max-width: 350px;
-}
-
-.footer-links h3 {
-    color: var(--color-text);
-    font-size: 17px;
-    margin: 0 0 15px 0;
-}
-
-.footer-links ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-.footer-links li {
-    margin-bottom: 12px;
-}
-
-.footer-links a {
-    color: var(--color-muted);
-    text-decoration: none;
-    font-size: 14px;
-    transition: color 0.3s ease;
-}
-
-.footer-links a:hover {
-    color: var(--color-gold);
-}
-
-.footer-bottom {
-    border-top: 1px solid var(--color-burgundy);
-    padding-top: 20px;
-    text-align: center;
-}
-
-.footer-bottom p {
-    color: #999999;
-    font-size: 13px;
-    margin: 0;
-}
-
-/* ========================================
-   RESPONSIVE DESIGN - TABLETS
-======================================== */
-
-@media (max-width: 1024px) {
-
-    .categories-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
+    margin: 0 0 30px;
 }
 
 
 /* ========================================
-   RESPONSIVE DESIGN - MOBILE
+   IBA COLLECTION - INTRODUCTION
 ======================================== */
-
-@media (max-width: 768px) {
-
-    /* Header and Navigation */
-
-    header {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-
-
-    /* Hero Section */
-
-    .hero {
-        padding: 80px 20px;
-    }
-
-    .hero-title {
-        font-size: 38px;
-    }
-
-    .hero-description {
-        font-size: 16px;
-    }
-
-    .hero-welcome {
-        font-size: 12px;
-        letter-spacing: 2px;
-    }
-
-
-    /* Categories Section */
-
-    .categories {
-        padding: 40px 5%;
-    }
-
-    .categories-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .section-title {
-        font-size: 28px;
-    }
-
-
-    /* About the Project Section */
-
-    .about-project {
-        grid-template-columns: 1fr;
-    }
-
-    .about-image img {
-        height: 280px;
-        min-height: 0;
-    }
-
-    .about-content {
-        padding: 40px 6%;
-    }
-
-    .about-title {
-        font-size: 32px;
-    }
-
-}
-@media (max-width: 768px) {
-
-    footer {
-        padding: 40px 6% 20px;
-    }
-
-    .footer-content {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
-
-}
-
-/* ========================================
-   IBA COCKTAILS COLLECTION
-======================================== */
-
-/* Active Navigation */
-
-nav a.active {
-    color: var(--color-gold);
-}
-
-/* Collection Introduction */
 
 .collection-hero {
     text-align: center;
@@ -524,31 +361,8 @@ nav a.active {
 }
 
 
-/* Collection Responsive Design */
-
-@media (max-width: 768px) {
-
-    .collection-hero {
-        padding: 60px 6% 40px;
-    }
-
-    .collection-title {
-        font-size: 40px;
-    }
-
-    .collection-label {
-        font-size: 11px;
-        letter-spacing: 2px;
-    }
-
-    .collection-description {
-        font-size: 15px;
-    }
-
-}
-
 /* ========================================
-   COCKTAIL COLLECTION GRID
+   IBA COLLECTION - COCKTAIL GRID
 ======================================== */
 
 .cocktail-collection {
@@ -593,16 +407,18 @@ nav a.active {
 }
 
 
-/* Cocktail Information */
+/* Cocktail Content */
 
 .cocktail-content {
     padding: 25px;
+
     display: flex;
     flex-direction: column;
     flex: 1;
 }
 
 .cocktail-content h2 {
+    color: var(--color-text);
     font-size: 28px;
     font-weight: 400;
     margin: 0 0 10px;
@@ -639,17 +455,223 @@ nav a.active {
 }
 
 
-/* Cocktail Collection Responsive Design */
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    background-color: var(--color-background);
+    border-top: 1px solid var(--color-burgundy);
+    padding: 50px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    margin-bottom: 35px;
+}
+
+.footer-brand h2 {
+    color: var(--color-gold);
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0 0 15px;
+}
+
+.footer-brand p {
+    color: var(--color-muted);
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 350px;
+}
+
+.footer-links h3 {
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 17px;
+    margin: 0 0 15px;
+}
+
+.footer-links ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: var(--color-muted);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--color-gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--color-burgundy);
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #999999;
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN - TABLETS
+======================================== */
 
 @media (max-width: 1024px) {
 
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .categories-grid,
     .cocktail-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
 }
 
+
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE
+======================================== */
+
 @media (max-width: 768px) {
+
+    /* Header and Navigation */
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 5%;
+    }
+
+    header h2 {
+        font-size: 24px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+
+    /* Hero Section */
+
+    .hero {
+        padding: 80px 6%;
+        min-height: 450px;
+
+        background-image:
+            linear-gradient(
+                to right,
+                rgba(16, 16, 16, 0.95),
+                rgba(16, 16, 16, 0.65)
+            ),
+            url("../images/hero-cocktail.jpg");
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero-title {
+        font-size: 38px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-welcome {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .hero-button {
+        padding: 14px 25px;
+        font-size: 12px;
+    }
+
+
+    /* Categories */
+
+    .categories {
+        padding: 40px 5%;
+    }
+
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+
+    /* About the Project */
+
+    .about-project {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        min-height: 280px;
+    }
+
+    .about-content {
+        padding: 40px 6%;
+    }
+
+    .about-title {
+        font-size: 32px;
+    }
+
+
+    /* IBA Collection Introduction */
+
+    .collection-hero {
+        padding: 60px 6% 40px;
+    }
+
+    .collection-title {
+        font-size: 40px;
+    }
+
+    .collection-label {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .collection-description {
+        font-size: 15px;
+    }
+
+
+    /* IBA Cocktail Cards */
 
     .cocktail-collection {
         padding: 20px 5% 40px;
@@ -657,6 +679,22 @@ nav a.active {
 
     .cocktail-grid {
         grid-template-columns: 1fr;
+    }
+
+    .cocktail-content h2 {
+        font-size: 25px;
+    }
+
+
+    /* Footer */
+
+    footer {
+        padding: 40px 6% 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
     }
 
 }
