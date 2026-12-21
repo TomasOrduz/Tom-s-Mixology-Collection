@@ -58,12 +58,97 @@
         </section>
 
 
-        <!-- Dynamic Cocktail Collection -->
+        
+<!-- Dynamic Cocktail Collection -->
 
-        <section class="cocktail-collection"
-                 aria-label="IBA Cocktail Collection">
+<section class="cocktail-collection"
+         aria-label="IBA Cocktail Collection">
 
-            <div id="cocktail-grid" class="cocktail-grid">
+    <!-- Search and Filters -->
+
+    <div class="collection-controls">
+
+        <div class="search-container">
+
+            <input type="search"
+                   id="cocktail-search"
+                   class="search-input"
+                   placeholder="Search by cocktail or ingredient..."
+                   aria-label="Search cocktails by name or ingredient">
+
+        </div>
+
+        <div class="category-filters">
+
+            <button type="button"
+                    class="filter-button active"
+                    data-category="All Cocktails"
+                    aria-pressed="true">
+                All Cocktails
+            </button>
+
+            <button type="button"
+                    class="filter-button"
+                    data-category="The Unforgettables"
+                    aria-pressed="false">
+                The Unforgettables
+            </button>
+
+            <button type="button"
+                    class="filter-button"
+                    data-category="Contemporary Classics"
+                    aria-pressed="false">
+                Contemporary Classics
+            </button>
+
+            <button type="button"
+                    class="filter-button"
+                    data-category="New Era Drinks"
+                    aria-pressed="false">
+                New Era Drinks
+            </button>
+
+        </div>
+
+        <p id="results-count"
+           class="results-count"
+           aria-live="polite">
+        </p>
+
+    </div>
+
+
+    <!-- Cocktail Cards -->
+
+    <div id="cocktail-grid" class="cocktail-grid">
+
+        <!-- JavaScript generates the cards -->
+
+    </div>
+
+
+    <!-- No Results Message -->
+
+    <div id="no-results" class="no-results" hidden>
+
+        <h2>No cocktails found.</h2>
+
+        <p>Try another cocktail, ingredient or category.</p>
+
+        <button type="button"
+                id="clear-filters"
+                class="filter-button">
+            Clear Filters
+        </button>
+
+    </div>
+
+    <noscript>
+        Please enable JavaScript to view the cocktail collection.
+    </noscript>
+
+</section>
+
 
                 <!-- JavaScript will generate the cocktail cards -->
 
