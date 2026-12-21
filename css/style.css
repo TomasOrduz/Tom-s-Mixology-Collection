@@ -1527,3 +1527,37 @@ footer {
     }
 
 }
+/* ========================================
+   KNOWLEDGE - CATEGORY IMAGES
+======================================== */
+
+.knowledge-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 25px;
+}
+
+
+/* Modern Mixology Featured Image */
+
+.knowledge-featured .knowledge-image {
+    aspect-ratio: 21 / 9;
+}
+
+
+/* Responsive Images */
+
+@media (max-width: 768px) {
+
+    .knowledge-image {
+        margin-bottom: 20px;
+    }
+
+    .knowledge-featured .knowledge-image {
+        aspect-ratio: 16 / 9;
+    }
+
+}
