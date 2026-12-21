@@ -1088,3 +1088,115 @@ footer {
     }
 
 }
+/* ========================================
+   COCKTAIL RECIPE - ICONS
+======================================== */
+
+.recipe-icon {
+    display: block;
+    position: relative;
+
+    width: 36px;
+    height: 36px;
+
+    margin: 0 auto 15px;
+
+    color: var(--color-gold);
+}
+
+
+/* Glassware Icon */
+
+.icon-glass::before {
+    content: "";
+    position: absolute;
+
+    width: 22px;
+    height: 27px;
+
+    top: 3px;
+    left: 7px;
+
+    border: 2px solid currentColor;
+    border-radius: 3px 3px 7px 7px;
+}
+
+.icon-glass::after {
+    content: "";
+    position: absolute;
+
+    width: 18px;
+    height: 2px;
+
+    top: 18px;
+    left: 9px;
+
+    background-color: currentColor;
+}
+
+
+/* Technique Icon */
+
+.icon-technique::before {
+    content: "";
+    position: absolute;
+
+    width: 2px;
+    height: 30px;
+
+    top: 3px;
+    left: 17px;
+
+    background-color: currentColor;
+    transform: rotate(35deg);
+}
+
+.icon-technique::after {
+    content: "";
+    position: absolute;
+
+    width: 8px;
+    height: 12px;
+
+    top: 0;
+    left: 22px;
+
+    border: 2px solid currentColor;
+    border-radius: 50%;
+
+    background-color: var(--color-card);
+    transform: rotate(35deg);
+}
+
+
+/* Garnish Icon */
+
+.icon-garnish::before {
+    content: "";
+    position: absolute;
+
+    width: 28px;
+    height: 15px;
+
+    top: 10px;
+    left: 4px;
+
+    border: 2px solid currentColor;
+    border-radius: 0 0 30px 30px;
+
+    transform: rotate(35deg);
+}
+
+.icon-garnish::after {
+    content: "";
+    position: absolute;
+
+    width: 2px;
+    height: 13px;
+
+    top: 13px;
+    left: 16px;
+
+    background-color: currentColor;
+    transform: rotate(35deg);
+}
