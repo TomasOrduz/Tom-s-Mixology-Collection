@@ -17,7 +17,9 @@
     --font-heading: Georgia, serif;
     --font-body: Arial, sans-serif;
 }
-
+* {
+    box-sizing: border-box;
+}
 body {
     background-color: #101010;
     color: #F5F0E8;
