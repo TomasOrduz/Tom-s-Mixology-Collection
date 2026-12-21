@@ -1332,3 +1332,55 @@ footer {
 .recipe-details[hidden] {
     display: none;
 }
+/* ========================================
+   SIGNATURE COCKTAILS
+======================================== */
+
+.signature-card {
+    border-color: #47354F;
+}
+
+.signature-title span {
+    color: #B99ACD;
+    font-style: italic;
+}
+
+.signature-image img {
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+.signature-accompaniment {
+    border-top: 1px solid var(--color-burgundy);
+    margin-top: 25px;
+    padding-top: 25px;
+}
+
+.signature-accompaniment p,
+.signature-card .recipe-preparation p {
+    color: var(--color-muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.signature-card .recipe-preparation p + p,
+.signature-card + .recipe-details .recipe-history p + p {
+    margin-top: 15px;
+}
+
+.signature-techniques {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.signature-techniques li {
+    color: var(--color-muted);
+    padding: 10px 0;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 15px;
+}
+
+.signature-techniques li:last-child {
+    border-bottom: none;
+}
