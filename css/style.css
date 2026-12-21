@@ -1,7 +1,22 @@
 
-/* ========================================
-   GENERAL STYLES
+
 ======================================== */
+/* Global CSS Variables */
+
+:root {
+    --color-background: #101010;
+    --color-text: #F5F0E8;
+    --color-gold: #D4B483;
+    --color-burgundy: #4A1520;
+    --color-wine: #722F37;
+    --color-accent: #B02A3C;
+    --color-muted: #C8C8C8;
+    --color-card: #151515;
+    --color-border: #303030;
+
+    --font-heading: Georgia, serif;
+    --font-body: Arial, sans-serif;
+}
 
 body {
     background-color: #101010;
@@ -71,12 +86,14 @@ nav a:hover {
     background-image:
         linear-gradient(
             to right,
-            #101010 55%,
-            transparent 80%
+            #101010 35%,
+            rgba(16, 16, 16, 0.95) 50%,
+            rgba(16, 16, 16, 0.5) 70%,
+            transparent 100%
         ),
         url("../images/hero-cocktail.jpg");
 
-    background-size: 100% 100%, auto 100%;
+    background-size: 100% 100%, cover;
     background-position: center, right center;
     background-repeat: no-repeat;
 }
