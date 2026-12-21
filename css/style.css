@@ -698,3 +698,142 @@ footer {
     }
 
 }
+
+/* ========================================
+   IBA COLLECTION - SEARCH AND FILTERS
+======================================== */
+
+.collection-controls {
+    margin-bottom: 30px;
+}
+
+
+/* Search Bar */
+
+.search-container {
+    margin-bottom: 25px;
+}
+
+.search-input {
+    width: 100%;
+    background-color: var(--color-card);
+    color: var(--color-text);
+
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+
+    padding: 18px 20px;
+    font-family: var(--font-body);
+    font-size: 15px;
+
+    transition: border-color 0.3s ease;
+}
+
+.search-input::placeholder {
+    color: #999999;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: var(--color-gold);
+}
+
+
+/* Category Filters */
+
+.category-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.filter-button {
+    background-color: var(--color-card);
+    color: var(--color-muted);
+
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+
+    padding: 12px 20px;
+
+    font-family: var(--font-body);
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.filter-button:hover {
+    border-color: var(--color-gold);
+    color: var(--color-text);
+}
+
+.filter-button.active {
+    background-color: var(--color-wine);
+    border-color: var(--color-wine);
+    color: var(--color-text);
+}
+
+.filter-button:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 4px;
+}
+
+
+/* Results Counter */
+
+.results-count {
+    color: var(--color-muted);
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* No Results Message */
+
+.no-results {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.no-results h2 {
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--color-text);
+}
+
+.no-results p {
+    color: var(--color-muted);
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+
+/* Search and Filters - Mobile */
+
+@media (max-width: 768px) {
+
+    .search-input {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .category-filters {
+        gap: 8px;
+    }
+
+    .filter-button {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .collection-controls {
+        margin-bottom: 25px;
+    }
+
+}
