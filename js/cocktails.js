@@ -1,10 +1,19 @@
+
+// ========================================
+// COCKTAIL COLLECTION DATA
+// ========================================
+
 const cocktails = [
 
     {
         name: "Negroni",
         category: "The Unforgettables",
         image: "images/iba/negroni.jpg",
-        ingredients: ["Gin", "Campari", "Sweet Vermouth"],
+        ingredients: [
+            "Gin",
+            "Campari",
+            "Sweet Vermouth"
+        ],
         recipe: "https://iba-world.com/iba-cocktail/negroni/"
     },
 
@@ -12,7 +21,11 @@ const cocktails = [
         name: "Margarita",
         category: "Contemporary Classics",
         image: "images/iba/margarita.jpg",
-        ingredients: ["Tequila", "Triple Sec", "Lime"],
+        ingredients: [
+            "Tequila",
+            "Triple Sec",
+            "Lime"
+        ],
         recipe: "https://iba-world.com/iba-cocktail/margarita/"
     },
 
@@ -20,15 +33,28 @@ const cocktails = [
         name: "Penicillin",
         category: "New Era Drinks",
         image: "images/iba/penicillin.jpg",
-        ingredients: ["Scotch", "Lemon", "Honey", "Ginger"],
+        ingredients: [
+            "Scotch",
+            "Lemon",
+            "Honey",
+            "Ginger"
+        ],
         recipe: "https://iba-world.com/iba-cocktail/penicillin/"
     }
 
 ];
 
 
+// ========================================
+// SELECT HTML ELEMENTS
+// ========================================
+
 const cocktailGrid = document.getElementById("cocktail-grid");
 
+
+// ========================================
+// DISPLAY COCKTAILS FUNCTION
+// ========================================
 
 function displayCocktails(cocktailList) {
 
@@ -46,7 +72,9 @@ function displayCocktails(cocktailList) {
 
                 <div class="cocktail-content">
 
-                    <h2>${cocktail.name}</h2>
+                    <h2>
+                        ${cocktail.name}
+                    </h2>
 
                     <p class="cocktail-category">
                         ${cocktail.category}
@@ -60,7 +88,9 @@ function displayCocktails(cocktailList) {
                        target="_blank"
                        rel="noopener noreferrer"
                        class="cocktail-link">
+
                         View Recipe →
+
                     </a>
 
                 </div>
@@ -74,7 +104,12 @@ function displayCocktails(cocktailList) {
 }
 
 
-// Display all cocktails when the page loads
+// ========================================
+// INITIALIZE THE COLLECTION
+// ========================================
 
-displayCocktails(cocktails);
+if (cocktailGrid) {
 
+    displayCocktails(cocktails);
+
+}
