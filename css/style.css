@@ -72,11 +72,18 @@ footer p {
     margin: 0;
 }
 
+
 .hero {
-    text-align: center;
-    padding: 120px 20px;
+    text-align: left;
+    padding: 120px 8%;
+    min-height: 400px;
     background-color: #101010;
+    background-image: url("../images/hero-cocktail.jpg");
+    background-size: auto 100%;
+    background-position: right center;
+    background-repeat: no-repeat;
 }
+
 
 .hero-welcome {
     color: #D4B483;
