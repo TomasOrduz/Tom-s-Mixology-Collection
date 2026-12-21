@@ -471,3 +471,78 @@ footer {
     }
 
 }
+
+/* ========================================
+   IBA COCKTAILS COLLECTION
+======================================== */
+
+/* Active Navigation */
+
+nav a.active {
+    color: var(--color-gold);
+}
+
+/* Collection Introduction */
+
+.collection-hero {
+    text-align: center;
+    padding: 80px 8% 60px;
+
+    background: linear-gradient(
+        to bottom,
+        #211014,
+        var(--color-background)
+    );
+}
+
+.collection-label {
+    color: var(--color-gold);
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin: 0 0 20px;
+}
+
+.collection-title {
+    font-size: 64px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--color-text);
+    margin: 0 0 25px;
+}
+
+.collection-title span {
+    color: #D85B68;
+    font-style: italic;
+}
+
+.collection-description {
+    color: var(--color-muted);
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+
+/* Collection Responsive Design */
+
+@media (max-width: 768px) {
+
+    .collection-hero {
+        padding: 60px 6% 40px;
+    }
+
+    .collection-title {
+        font-size: 40px;
+    }
+
+    .collection-label {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .collection-description {
+        font-size: 15px;
+    }
+
+}
